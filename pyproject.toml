@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "espn-nfl-api"
+version = "0.1.0"
+description = "Unofficial public ESPN NFL collection and normalization"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["tzdata"]
+
+[project.scripts]
+espn-nfl = "espn_feed:main"
+
+[tool.setuptools]
+py-modules = ["espn_feed", "espn_utils", "espn_cache"]

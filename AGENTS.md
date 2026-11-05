@@ -1,0 +1,9 @@
+- Preserve the existing public NFL endpoint scope and output field semantics.
+- Keep HTTP collection separate from normalization and optional response caching.
+- Preserve actual receipt times, payload hashes, provider identities, and explicit correction handling.
+- Reject incomplete pagination and contradictory supplied statistics; never infer missing player values or historical live states.
+- Use synthetic fixtures and injected fetchers for tests; avoid live network calls in the test suite.
+- Run `python -B -m unittest discover -v` after relevant code changes.
+- Keep response captures, logs, research notes, data, caches, virtual environments, secrets, and machine-specific paths out of tracked files.
+- Keep packaging limited to the standalone provider, utilities, and optional cache.
+- Write concise passive prose in persistent documentation; use direct commands in agent instructions.
